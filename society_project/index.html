@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Society Financial Management System</title>
+
+<style>
+
+body{
+margin:0;
+font-family:Segoe UI, sans-serif;
+background:#0f172a;
+color:white;
+}
+
+/* Sidebar */
+
+.sidebar{
+width:240px;
+height:100vh;
+background:#111827;
+position:fixed;
+padding-top:25px;
+}
+
+.sidebar h2{
+text-align:center;
+color:#facc15;
+margin-bottom:30px;
+}
+
+.sidebar a{
+display:block;
+padding:14px;
+margin:10px;
+text-decoration:none;
+color:white;
+border-radius:8px;
+transition:0.3s;
+}
+
+.sidebar a:hover{
+background:#facc15;
+color:black;
+}
+
+/* Main section */
+
+.main{
+margin-left:260px;
+padding:30px;
+}
+
+/* Dashboard grid */
+
+.container{
+display:grid;
+grid-template-columns:repeat(2, 300px);
+gap:25px;
+justify-content:center;
+margin-top:40px;
+}
+
+/* Cards */
+
+.card{
+background:#1e293b;
+padding:25px;
+border-radius:12px;
+box-shadow:0px 4px 12px rgba(0,0,0,0.4);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+}
+
+/* Buttons */
+
+.card a{
+display:inline-block;
+margin-top:10px;
+text-decoration:none;
+color:white;
+background:#2563eb;
+padding:10px 18px;
+border-radius:8px;
+font-size:16px;
+}
+
+.card a:hover{
+background:#1d4ed8;
+}
+
+.title{
+text-align:center;
+font-size:28px;
+margin-top:10px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Sidebar -->
+
+<div class="sidebar">
+
+<h2>SF System</h2>
+
+<a href="add_member.html">👤 Add Member</a>
+<a href="view_members.php">📋 View Members</a>
+<a href="update_member_list.php">✏ Update Member</a>
+<a href="delete_member_list.php">🗑 Delete Member</a>
+<a href="add_payment.php">💰 Add Maintenance Payment</a>
+<a href="view_payments.php">📊 View Maintenance Payments</a>
+
+</div>
+
+
+<!-- Main Dashboard -->
+
+<div class="main">
+
+<div class="title">
+Society Financial Management System
+</div>
+
+<div class="container">
+
+<div class="card">
+<h3>Add New Member</h3>
+<a href="add_member.html">Open</a>
+</div>
+
+<div class="card">
+<h3>View Members</h3>
+<a href="view_members.php">Open</a>
+</div>
+
+<div class="card">
+<h3>Update Member Details</h3>
+<a href="update_member_list.php">Open</a>
+</div>
+
+<div class="card">
+<h3>Delete Member</h3>
+<a href="delete_member_list.php">Open</a>
+</div>
+
+<div class="card">
+<h3>Add Maintenance Payment</h3>
+<a href="add_payment.php">Open</a>
+</div>
+
+<div class="card">
+<h3>View Maintenance Payments</h3>
+<a href="view_payments.php">Open</a>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

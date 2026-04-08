@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>To-Do List</title>
+<style>
+body{font-family:Arial;text-align:center;}
+input{padding:5px;}
+button{padding:5px;}
+li{margin:5px;}
+.done{text-decoration:line-through;color:gray;}
+</style>
+</head>
+<body>
+
+<h3>To-Do List</h3>
+
+<input type="text" id="task" placeholder="Enter task">
+<button onclick="addTask()">Add</button>
+
+<ul id="list"></ul>
+
+<script>
+function addTask(){
+    let text = document.getElementById("task").value;
+    if(text === "") return;
+
+    let li = document.createElement("li");
+    li.textContent = text;
+
+    li.onclick = function(){
+        li.classList.toggle("done");
+    };
+
+    let del = document.createElement("button");
+    del.textContent = "X";
+    del.onclick = function(){
+        li.remove();
+    };
+
+    li.appendChild(del);
+    document.getElementById("list").appendChild(li);
+    document.getElementById("task").value = "";
+}
+</script>
+
+</body>
+</html>
